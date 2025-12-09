@@ -1,0 +1,5 @@
+{
+  "name": "Premios Forocochers",
+  "description": "An interactive voting platform for the prestigious Forocochers Awards, featuring Google Sign-In simulation and AI-generated voting summaries.",
+  "requestFramePermissions": []
+}
